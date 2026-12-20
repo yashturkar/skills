@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sitrep"
+  short_description: "Check actual job progress, failures, resources and ETA"
+  default_prompt: "Use $sitrep to give me a brief status report for the current work with verified progress, blockers and ETA."

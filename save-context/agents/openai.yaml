@@ -1,0 +1,4 @@
+interface:
+  display_name: "Save Context"
+  short_description: "Save verified project state and deferred decisions"
+  default_prompt: "Use $save-context to update the project harness with current progress, decisions, holds and next steps."

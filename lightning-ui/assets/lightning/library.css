@@ -1,0 +1,82 @@
+:root {
+  --policy-lightness: 76%;
+}
+:root[data-theme='light'] {
+  --policy-lightness: 50%;
+}
+.policy-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 14px 0;
+}
+.policy-bar label {
+  display: grid;
+  gap: 5px;
+  font-size: 0.76rem;
+  color: var(--color-muted);
+}
+.policy-bar :is(select, button),
+.library-scroll button {
+  border: 1px solid var(--color-rule-2);
+  border-radius: 7px;
+  color: var(--color-ink);
+  background: var(--color-paper-2);
+  padding: 6px 10px;
+  min-height: 36px;
+  font-size: 0.86rem;
+  cursor: pointer;
+  max-width: 100%;
+}
+.policy-bar :is(select, button):hover,
+.library-scroll button:hover {
+  border-color: var(--color-accent);
+}
+.library-scroll {
+  overflow: auto;
+  border: 1px solid var(--color-rule);
+  border-radius: 12px;
+}
+.library-scroll table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-paper-2);
+}
+.library-scroll :is(th, td) {
+  text-align: left;
+  padding: 14px;
+  border-bottom: 1px solid var(--color-rule);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.library-scroll th,
+.library-note,
+.library-scroll small {
+  color: var(--color-muted);
+  font-size: 0.83rem;
+}
+.library-note {
+  margin: 12px 0;
+}
+.library-scroll small {
+  display: block;
+  margin-top: 4px;
+}
+.library-scroll input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-accent);
+}
+#app-content .work-tabs {
+  flex-wrap: wrap;
+}
+@media (max-width: 30rem) {
+  #app-content .work-tabs button {
+    padding-inline: 7px;
+    font-size: 0.78rem;
+  }
+  .policy-bar label {
+    min-width: 0;
+  }
+}

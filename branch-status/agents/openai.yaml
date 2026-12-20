@@ -1,0 +1,4 @@
+interface:
+  display_name: "Branch Status"
+  short_description: "Map Git branches, remote status and active worktrees"
+  default_prompt: "Use $branch-status to show recent branches, how they relate, what is unpushed and where each worktree lives."

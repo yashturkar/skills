@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lightning UI"
+  short_description: "Build or restyle apps with the Lightning Console design"
+  default_prompt: "Use $lightning-ui to build a responsive application in the Lightning Console style."

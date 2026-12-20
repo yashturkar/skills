@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Uncommitted Changes"
+  short_description: "Review pending changes and assess commit readiness"
+  default_prompt: "Use $review-uncommitted to review my pending changes, flag concrete issues, and propose commit slices with a readiness verdict."

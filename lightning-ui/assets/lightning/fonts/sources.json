@@ -1,0 +1,52 @@
+[
+  {
+    "name": "host-grotesk-0.woff2",
+    "css_source": "https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap",
+    "asset_source": "https://fonts.gstatic.com/s/hostgrotesk/v5/co3UmWBnlCJ3U42vbbfdwMjzqHAXOdFzqU5PuefOzhY.ttf",
+    "bytes": 20404,
+    "original_bytes": 55108,
+    "local_format": "woff2",
+    "local_sha256": "70c633e98758818764709e495e6dca1e8e73bd128236348793478986d5655f21",
+    "conversion": "fontTools/brotlicffi; glyphs and weights retained from source TTF"
+  },
+  {
+    "name": "host-grotesk-1.woff2",
+    "css_source": "https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap",
+    "asset_source": "https://fonts.gstatic.com/s/hostgrotesk/v5/co3UmWBnlCJ3U42vbbfdwMjzqHAXOdFzqU5PudXOzhY.ttf",
+    "bytes": 20488,
+    "original_bytes": 55124,
+    "local_format": "woff2",
+    "local_sha256": "ea055a7249c54fcbb77c7055081a9846954693b98fe0032c891d1e081b9c1323",
+    "conversion": "fontTools/brotlicffi; glyphs and weights retained from source TTF"
+  },
+  {
+    "name": "host-grotesk-2.woff2",
+    "css_source": "https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap",
+    "asset_source": "https://fonts.gstatic.com/s/hostgrotesk/v5/co3UmWBnlCJ3U42vbbfdwMjzqHAXOdFzqU5PuTnJzhY.ttf",
+    "bytes": 20524,
+    "original_bytes": 55104,
+    "local_format": "woff2",
+    "local_sha256": "5b96df619a6b3c5319d1964b4e1ae596e39deda46cffa584f49c5495dd0bcc78",
+    "conversion": "fontTools/brotlicffi; glyphs and weights retained from source TTF"
+  },
+  {
+    "name": "atkinson-mono-0.woff2",
+    "css_source": "https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap",
+    "asset_source": "https://fonts.gstatic.com/s/atkinsonhyperlegiblemono/v8/tssNAoFBci4C4gvhPXrt3wjT1MqSzhA4t7IIcncBiyihrK15gZ4k_SaZHNeiDQ.ttf",
+    "bytes": 14428,
+    "original_bytes": 32768,
+    "local_format": "woff2",
+    "local_sha256": "cd11fecb1670359dfac98796517c63b28703c6a5c9905c4f6d837fd521abaac0",
+    "conversion": "fontTools/brotlicffi; glyphs and weights retained from source TTF"
+  },
+  {
+    "name": "atkinson-mono-1.woff2",
+    "css_source": "https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;500&display=swap",
+    "asset_source": "https://fonts.gstatic.com/s/atkinsonhyperlegiblemono/v8/tssNAoFBci4C4gvhPXrt3wjT1MqSzhA4t7IIcncBiyihrK15gZ4k_SaZLteiDQ.ttf",
+    "bytes": 14408,
+    "original_bytes": 32816,
+    "local_format": "woff2",
+    "local_sha256": "c3219fef503c41f281d09496808710636ddb611bd0387f8c49074993b5164f7a",
+    "conversion": "fontTools/brotlicffi; glyphs and weights retained from source TTF"
+  }
+]

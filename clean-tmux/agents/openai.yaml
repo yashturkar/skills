@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clean tmux"
+  short_description: "Identify idle sessions and safely retire approved ones"
+  default_prompt: "Use $clean-tmux to review tmux sessions, identify what can be closed and show me the candidates before cleanup."

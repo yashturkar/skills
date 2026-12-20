@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work on Helios"
+  short_description: "Manage projects, data and remote jobs on Helios"
+  default_prompt: "Use $work-on-helios to check Helios and prepare the workspace for my project."

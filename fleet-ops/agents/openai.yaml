@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fleet Operations"
+  short_description: "Check Verda workers, cost, recovery and archives"
+  default_prompt: "Use $fleet-ops to check the current Verda fleet, costs, worker progress and any action needed."
