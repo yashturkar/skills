@@ -8,6 +8,7 @@ One directory per personal skill. Codex manages its own system and plugin skills
 | `$clean-tmux` | Identify stale sessions and close only explicitly authorized ones. |
 | `$fleet-ops` | Check and manage Lightning Verda fleets, costs, queues and recovery. |
 | `$hallmark` | Design distinctive websites and pages with responsive layouts and visual checks. |
+| `$hardware-workshop` | Build numbered CAD viewers, assembly guides, parts lists and print kits. |
 | `$lightning-ui` | Build or restyle apps using Lightning Console fonts, components, themes and templates. |
 | `$review-uncommitted` | Review pending changes for bugs, commit readiness and logical commit slices. |
 | `$save-context` | Save decisions, lessons and a restartable handoff in the project harness. |

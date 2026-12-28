@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hardware Workshop"
+  short_description: "Build numbered CAD viewers, print kits and assembly guides"
+  default_prompt: "Use $hardware-workshop to create or refresh the workshop for this CAD project."
