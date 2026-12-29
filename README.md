@@ -10,6 +10,7 @@ One directory per personal skill. Codex manages its own system and plugin skills
 | `$hallmark` | Design distinctive websites and pages with responsive layouts and visual checks. |
 | `$hardware-workshop` | Build numbered CAD viewers, assembly guides, parts lists and print kits. |
 | `$lightning-ui` | Build or restyle apps using Lightning Console fonts, components, themes and templates. |
+| `$project-agent-harness` | Set up a repository with agent instructions, L1/L2 memory and dated handoff notes. |
 | `$review-uncommitted` | Review pending changes for bugs, commit readiness and logical commit slices. |
 | `$save-context` | Save decisions, lessons and a restartable handoff in the project harness. |
 | `$sitrep` | Report progress, blockers and timing for running jobs and experiments. |
